@@ -133,8 +133,8 @@
     main.innerHTML =
       hero +
       '<section class="container" id="catalogue">' +
-        '<h2 class="section-title">' + esc(categoryLabel(categoryId)) + "</h2>" +
-        '<p class="catalogue-head">共 ' + list.length + " 件產品</p>" +
+        '<h2 class="section-title">' + esc(categoryLabel(categoryId)) +
+          '<span class="count">(' + list.length + ")</span></h2>" +
         '<nav class="tabs" aria-label="產品分類">' + tabs + "</nav>" +
         (list.length
           ? '<div class="grid">' + list.map(productCard).join("") + "</div>"
