@@ -17,7 +17,8 @@
 
   然後打開 http://localhost:8000
 
-- **上線**：檔案可以直接放上任何靜態網站寄存服務，例如 GitHub Pages、Netlify 或 Vercel。
+- **上線網址（GitHub Pages）**：https://slashrickychan-pixel.github.io/shopwithCK/
+  在 Settings → Pages 中設定為由 `claude/upbeat-newton-0hbm6o` 分支的 `/ (root)` 發佈。分支每次更新後，網站會在一至兩分鐘內自動更新。
 
 ## 網址結構
 
