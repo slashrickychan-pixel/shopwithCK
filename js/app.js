@@ -70,6 +70,20 @@
       '" target="_blank" rel="noopener">' + IG_ICON + esc(label) + "</a>";
   }
 
+
+  // Configure a public Stripe Payment Link on each real product variant.
+  // Never put Stripe secret keys in this static website.
+  function paymentPanel(p, selected) {
+    var link = String(p.variants[selected].stripePaymentLink || "");
+    var ready = !p.sample && /^https:\/\/buy\.stripe\.com\/[A-Za-z0-9_]+$/.test(link);
+    return '<section class="desc" aria-label="預訂及付款"><h2>預訂及付款</h2>' +
+      '<p>全店預訂｜2027年2月20日截單｜預計2027年2月28日到港</p>' +
+      '<p>只限順豐到付，運費由客人承擔。預訂須付全數；如缺貨，全數退回該件缺貨貨品的款項。</p>' +
+      (ready ? '<a class="btn" href="' + esc(link) + '" target="_blank" rel="noopener">透過 Stripe 付款</a>' :
+      '<button class="btn" type="button" disabled aria-disabled="true" style="opacity:.55;cursor:not-allowed">Stripe 付款尚未開放</button><p class="hint">暫未接受網上付款，請待付款功能開放。</p>') +
+      '</section>';
+  }
+
   function copyText(text) {
     if (navigator.clipboard && window.isSecureContext) {
       return navigator.clipboard.writeText(text);
@@ -119,8 +133,8 @@
       ? '<section class="hero">' +
           '<p class="hero-eyebrow">BEAUTY SOURCING</p>' +
           "<h1>美妝護膚 · 代購服務</h1>" +
-          "<p>為香港客人搜羅化妝品及護膚品。於網站挑選心水產品，再透過 Instagram 私訊向我們查詢或落單。</p>" +
-          '<ol class="steps"><li>① 瀏覽產品</li><li>② 查看詳情</li><li>③ Instagram 私訊落單</li></ol>' +
+          "<p>為香港客人搜羅化妝品及護膚品。於網站挑選心水產品，所有貨品均為預訂，可透過 Instagram 查詢。Stripe 付款功能即將開放。</p>" +
+          '<ol class="steps"><li>① 瀏覽產品</li><li>② 查看詳情</li><li>③ Stripe 付款（即將開放）</li></ol>' +
           '<a class="btn" href="#/category/all">瀏覽產品</a>' +
         "</section>"
       : "";
@@ -191,6 +205,7 @@
             '<p class="detail-price" id="detail-price">' + esc(money(p.variants[0].price)) + "</p>" +
             '<p class="option-label">容量／款式：<span id="variant-label">' + esc(p.variants[0].label) + "</span></p>" +
             '<div class="variants" role="group" aria-label="容量／款式">' + variants + "</div>" +
+            '<div id="payment-panel">' + paymentPanel(p, selected) + '</div>' +
             igNote +
             '<div class="actions">' +
               '<button type="button" class="btn btn-outline" id="copy-btn">複製產品資料</button>' +
@@ -222,6 +237,7 @@
         });
         document.getElementById("detail-price").textContent = money(p.variants[selected].price);
         document.getElementById("variant-label").textContent = p.variants[selected].label;
+        document.getElementById("payment-panel").innerHTML = paymentPanel(p, selected);
       });
     });
 
@@ -264,11 +280,11 @@
           "<li>發送私訊並貼上產品資料，我們會回覆確認詳情。</li>" +
         "</ol>" +
         "<p>" + igLine + "</p>" +
-        "<p>本網站暫不設網上付款。網站價錢以港幣（HK$）顯示，最終訂單詳情以 Instagram 私訊確認為準。</p>" +
-        "<h2>送貨安排及運費</h2>" + tbc +
-        "<h2>付款方式</h2>" + tbc +
-        "<h2>預訂及等候時間</h2>" + tbc +
-        "<h2>退換及退款政策</h2>" + tbc +
+        "<p>網站價錢以港幣（HK$）顯示。付款將透過 Stripe 處理，目前尚未開放。</p>" +
+        "<h2>送貨安排及運費</h2><p>只限順豐到付，運費由客人承擔。</p>" +
+        "<h2>付款方式</h2><p>只限 Stripe，預訂須付全數。付款功能尚未開放，暫未接受網上付款。</p>" +
+        "<h2>預訂及等候時間</h2><p>所有貨品均為預訂。今團2027年2月20日截單，預計2027年2月28日到港；到港日期並非送達日期。</p>" +
+        "<h2>退換及退款政策</h2><p>如個別貨品缺貨，將全數退回該件缺貨貨品的款項。</p><p>其他退換安排待店主確認。</p>" +
       "</div>";
     document.title = "如何訂購｜" + CONFIG.brandName;
     setActiveNav("info");
