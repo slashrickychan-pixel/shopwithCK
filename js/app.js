@@ -75,9 +75,9 @@
   // Never put Stripe secret keys in this static website.
   function paymentPanel(p, selected) {
     var link = String(p.variants[selected].stripePaymentLink || "");
-    var ready = !p.sample && /^https:\/\/buy\.stripe\.com\/[A-Za-z0-9_]+$/.test(link);
+    var ready = CONFIG.stripeEnabled === true && !!CONFIG.preorderYear && !p.sample && /^https:\/\/buy\.stripe\.com\/[A-Za-z0-9_]+$/.test(link);
     return '<section class="desc" aria-label="預訂及付款"><h2>預訂及付款</h2>' +
-      '<p>全店預訂｜2027年2月20日截單｜預計2027年2月28日到港</p>' +
+      '<p>全店預訂｜' + esc(CONFIG.preorderDeadline) + ' 截單｜預計 ' + esc(CONFIG.expectedArrival) + ' 到港（年份待確認）</p>' +
       '<p>只限順豐到付，運費由客人承擔。預訂須付全數；如缺貨，全數退回該件缺貨貨品的款項。</p>' +
       (ready ? '<a class="btn" href="' + esc(link) + '" target="_blank" rel="noopener">透過 Stripe 付款</a>' :
       '<button class="btn" type="button" disabled aria-disabled="true" style="opacity:.55;cursor:not-allowed">Stripe 付款尚未開放</button><p class="hint">暫未接受網上付款，請待付款功能開放。</p>') +
@@ -104,7 +104,7 @@
 
   // ---------- views ----------
   function productCard(p) {
-    var badges = "";
+    var badges = '<span class="badge">預訂</span>';
     if (p.sample) badges += '<span class="badge badge-sample">示例</span>';
     if (p.isNew) badges += '<span class="badge">新品</span>';
     return (
@@ -116,6 +116,7 @@
         '<div class="card-body">' +
           '<span class="card-brand">' + esc(p.brand) + "</span>" +
           '<span class="card-name">' + esc(p.name) + "</span>" +
+          '<span class="card-size">' + esc(p.englishName || "") + "</span>" +
           '<span class="card-size">' + esc(sizeSummary(p)) + "</span>" +
           '<span class="card-price">' + esc(priceRange(p)) + "</span>" +
         "</div>" +
@@ -129,6 +130,7 @@
       return categoryId === "all" || p.category === categoryId;
     });
 
+    var preorderNotice = '<aside class="preorder-notice"><strong>全店預訂貨品</strong><p>' + esc(CONFIG.preorderDeadline) + ' 截單 · 預計 ' + esc(CONFIG.expectedArrival) + ' 到港（年份待確認）</p><p>只限順豐到付 · 預訂須付全數 · 缺貨退回該件貨品全額</p></aside>';
     var hero = withHero
       ? '<section class="hero">' +
           '<p class="hero-eyebrow">BEAUTY SOURCING</p>' +
@@ -145,7 +147,7 @@
     }).join("");
 
     main.innerHTML =
-      hero +
+      hero + preorderNotice +
       '<section class="container" id="catalogue">' +
         '<h2 class="section-title">' + esc(categoryLabel(categoryId)) +
           '<span class="count">(' + list.length + ")</span></h2>" +
@@ -202,6 +204,8 @@
             (p.sample ? '<p><span class="badge badge-sample">示例產品</span></p>' : "") +
             '<p class="detail-brand">' + esc(p.brand) + "</p>" +
             '<h1 class="detail-name">' + esc(p.name) + "</h1>" +
+            '<p>' + esc(p.englishName || '') + '</p>' +
+            '<p class="preorder-notice">預訂貨品 · ' + esc(CONFIG.preorderDeadline) + ' 截單 · 預計 ' + esc(CONFIG.expectedArrival) + ' 到港（年份待確認）<br>只限順豐到付，運費由客人承擔。</p>' +
             '<p class="detail-price" id="detail-price">' + esc(money(p.variants[0].price)) + "</p>" +
             '<p class="option-label">容量／款式：<span id="variant-label">' + esc(p.variants[0].label) + "</span></p>" +
             '<div class="variants" role="group" aria-label="容量／款式">' + variants + "</div>" +
@@ -283,7 +287,7 @@
         "<p>網站價錢以港幣（HK$）顯示。付款將透過 Stripe 處理，目前尚未開放。</p>" +
         "<h2>送貨安排及運費</h2><p>只限順豐到付，運費由客人承擔。</p>" +
         "<h2>付款方式</h2><p>只限 Stripe，預訂須付全數。付款功能尚未開放，暫未接受網上付款。</p>" +
-        "<h2>預訂及等候時間</h2><p>所有貨品均為預訂。今團2027年2月20日截單，預計2027年2月28日到港；到港日期並非送達日期。</p>" +
+        "<h2>預訂及等候時間</h2><p>所有貨品均為預訂。今團2月20日截單，預計2月28日到港（年份待確認）；到港日期並非送達日期。</p>" +
         "<h2>退換及退款政策</h2><p>如個別貨品缺貨，將全數退回該件缺貨貨品的款項。</p><p>其他退換安排待店主確認。</p>" +
       "</div>";
     document.title = "如何訂購｜" + CONFIG.brandName;

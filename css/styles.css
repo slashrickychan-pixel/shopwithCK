@@ -253,3 +253,6 @@ main:focus { outline: none; }
   .detail-name { font-size: 28px; }
   .actions { grid-template-columns: 1fr 1fr; }
 }
+
+.preorder-notice,.payment-preview { background:#f3f0ec; padding:20px; margin:20px auto; max-width:1200px; line-height:1.7; }
+.payment-preview .btn:disabled { opacity:.6; cursor:not-allowed; }

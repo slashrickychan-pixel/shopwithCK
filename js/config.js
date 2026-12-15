@@ -21,4 +21,10 @@ window.SITE_CONFIG = {
 
   // 貨幣符號 Currency label
   currency: "HK$",
+  preorderDeadline: "2月20日",
+  expectedArrival: "2月28日",
+  // Year must be confirmed before enabling checkout.
+  preorderYear: null,
+  // Stripe integration is intentionally disabled until configured and tested.
+  stripeEnabled: false,
 };
