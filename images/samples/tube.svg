@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" width="600" height="600">
+<rect width="600" height="600" fill="#ecf0f3"/>
+<path d="M250 130 L350 130 L380 400 L220 400 Z" fill="#d7e0e6" stroke="#b6c3cc" stroke-width="4"/><rect x="235" y="400" width="130" height="70" rx="8" fill="#b6c3cc"/><rect x="262" y="210" width="76" height="110" rx="4" fill="#f7f9fa"/>
+<text x="300" y="540" text-anchor="middle" font-family="sans-serif" font-size="26" letter-spacing="4" fill="#8a7f78">示例圖片 SAMPLE</text>
+</svg>
