@@ -5,7 +5,6 @@ Traditional Chinese / HKD preorder catalogue. Static HTML, CSS and JavaScript.
 Run: `python3 -m http.server 8000` and open http://localhost:8000.
 
 ## Current setup
-- Curél mousse serum, 120g: HK$210.
 - Elégance La Poudre Haute Nuance, IV, 8.8g with case: HK$720. No refill.
 - All products are preorders. 20 February cutoff, expected arrival in Hong Kong 28 February. Year requires confirmation.
 - SF Express freight collect only; customer pays shipping.
@@ -22,7 +21,7 @@ Confirm preorder year, configure and test Stripe checkout and order fulfilment, 
 
 ## Additional catalogue
 
-Seven new products (eight variants) added from the owner's ten screenshots. Existing two products retained. The supplied screenshots are stored unchanged; CSS positions the product area in the catalogue. Screenshots may show Japanese prices; the website HKD price controls.
+Seven new products (eight variants) added from the owner's ten screenshots. Elégance La Poudre retained; Curél mousse serum subsequently removed at the owner's request. The supplied screenshots are stored unchanged; CSS positions the product area in the catalogue. Screenshots may show Japanese prices; the website HKD price controls.
 
 | Product | Variant | JPY before tax | HKD |
 |---|---|---:|---:|

@@ -2,23 +2,6 @@
 // b idol loose powder uses the REGULAR tax-exclusive price of JPY 1,800.
 window.PRODUCTS = [
   {
-    "id": "curel-mousse-serum-120g",
-    "category": "skincare",
-    "brand": "Curél",
-    "name": "碳酸泡沫精華",
-    "englishName": "Intensive Moisture Care Mousse Serum",
-    "description": "120g。日本代購預訂產品。",
-    "images": [
-      "images/products/placeholder.svg"
-    ],
-    "variants": [
-      {
-        "label": "120g",
-        "price": 210
-      }
-    ]
-  },
-  {
     "id": "elegance-la-poudre-iv-8-8g",
     "category": "makeup",
     "brand": "Elégance",
