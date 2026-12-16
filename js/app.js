@@ -221,6 +221,7 @@
               igButton("前往 Instagram 私訊") +
             "</div>" +
             '<p class="hint">建議先按「複製產品資料」，再到 Instagram 私訊貼上，方便我們確認你想訂購的產品。Instagram 不會自動填寫或發送訊息。</p>' +
+            (p.whyIBuy ? '<section class="desc" aria-label="點解我想買"><h2>點解我想買</h2>' + String(p.whyIBuy).split("\n").map(function (line) { return "<p>" + esc(line) + "</p>"; }).join("") + "</section>" : "") +
             '<section class="desc"><h2>產品描述</h2>' + desc + "</section>" +
           "</div>" +
         "</article>" +

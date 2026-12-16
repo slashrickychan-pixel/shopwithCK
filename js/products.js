@@ -16,7 +16,8 @@ window.PRODUCTS = [
         "label": "IV · 8.8g 正裝",
         "price": 720
       }
-    ]
+    ],
+    "whyIBuy": "台灣化妝師 Corey 同 YouTuber Giny 推介！呢個色號上面後有自然光澤，妝感精緻又唔會太啞。"
   },
   {
     "id": "dior-capture-pdrn-shot",
@@ -37,7 +38,8 @@ window.PRODUCTS = [
         "price": 710,
         "jpyTaxExclusive": 11800
       }
-    ]
+    ],
+    "whyIBuy": "最令我心動嘅係：同屬 LVMH Group 嘅 Guerlain，頂級系列更新後，上一代嘅成分就下放到 Dior 呢條護膚系列。用平好多嘅價錢體驗高端配方，真係好吸引！"
   },
   {
     "id": "dior-capture-le-serum",
@@ -63,7 +65,8 @@ window.PRODUCTS = [
         "price": 1280,
         "jpyTaxExclusive": 21200
       }
-    ]
+    ],
+    "whyIBuy": "最令我心動嘅係：同屬 LVMH Group 嘅 Guerlain，頂級系列更新後，上一代嘅成分就下放到 Dior 呢條護膚系列。用平好多嘅價錢體驗高端配方，真係好吸引！"
   },
   {
     "id": "bidol-aisare-loose-powder-01",
@@ -84,7 +87,8 @@ window.PRODUCTS = [
         "price": 110,
         "jpyTaxExclusive": 1800
       }
-    ]
+    ],
+    "whyIBuy": "成日喺日本 YouTuber 嘅愛用品分享見到！最吸引我係大家都話佢好保濕，好想試下定妝後都保持滋潤嘅感覺。"
   },
   {
     "id": "bidol-fuwa-hoppe-cheek-01",
@@ -105,7 +109,8 @@ window.PRODUCTS = [
         "price": 100,
         "jpyTaxExclusive": 1600
       }
-    ]
+    ],
+    "whyIBuy": "入選幾位日本 YouTuber 嘅年度最愛，睇完分享就被燒着，好想親身試下妝效！"
   },
   {
     "id": "haku-night-cream-mask",
@@ -126,7 +131,8 @@ window.PRODUCTS = [
         "price": 510,
         "jpyTaxExclusive": 8500
       }
-    ]
+    ],
+    "whyIBuy": "呢支係 HAKU 全品牌美白有效成分濃度最高嘅產品，所以想試 HAKU 美白護理，我就想直接由呢支入手！"
   },
   {
     "id": "elegance-plaisir-eyes-10",
@@ -147,7 +153,8 @@ window.PRODUCTS = [
         "price": 210,
         "jpyTaxExclusive": 3500
       }
-    ]
+    ],
+    "whyIBuy": "台灣 YouTuber Pinky Don't Stop 嘅年度最愛！一隻顏色就可以完成有層次嘅眼妝，簡單又有高貴感。"
   },
   {
     "id": "dior-forever-on-set-powder-05",
@@ -168,7 +175,8 @@ window.PRODUCTS = [
         "price": 450,
         "jpyTaxExclusive": 7500
       }
-    ]
+    ],
+    "whyIBuy": "最心動係 05 呢隻亞洲限定粉紅色！我見到嘅網上用後分享幾乎都係好評，令人好想親身試下妝效。"
   },
   {
     "id": "elixir-total-v-firming-cream",
@@ -189,7 +197,8 @@ window.PRODUCTS = [
         "jpyTaxExclusive": 10200
       }
     ],
-    "imagePosition": "50% 24%"
+    "imagePosition": "50% 24%",
+    "whyIBuy": "我心目中 Shiseido Group 嘅抗老愛將！以開架價錢帶來最新嘅抗老成分同科技，性價比好吸引。\n舊版已經用完一罐，滋潤度同效果都令我滿意，所以好期待新版，乾肌可以留意！"
   },
   {
     "id": "elixir-retinopower-wrinkle-cream",
@@ -209,7 +218,8 @@ window.PRODUCTS = [
         "price": 480,
         "jpyTaxExclusive": 8000
       }
-    ]
+    ],
+    "whyIBuy": "我心目中 Shiseido Group 嘅抗老愛將！以開架價錢帶來最新嘅抗老成分同科技，性價比好吸引。"
   },
   {
     "id": "elixir-the-serum",
@@ -230,7 +240,8 @@ window.PRODUCTS = [
         "jpyTaxExclusive": 8100
       }
     ],
-    "imagePosition": "50% 48%"
+    "imagePosition": "50% 48%",
+    "whyIBuy": "我心目中 Shiseido Group 嘅抗老愛將！以開架價錢帶來最新嘅抗老成分同科技，性價比好吸引。"
   },
   {
     "id": "takami-skinpeel",
@@ -250,7 +261,8 @@ window.PRODUCTS = [
         "price": 320,
         "jpyTaxExclusive": 5200
       }
-    ]
+    ],
+    "whyIBuy": "我已經用完第二支！用落溫和，對改善粗糙同暗粒有感，係我會繼續回購嘅角質護理精華。"
   },
   {
     "id": "takami-essence-5ce-premium",
@@ -270,7 +282,8 @@ window.PRODUCTS = [
         "price": 450,
         "jpyTaxExclusive": 7500
       }
-    ]
+    ],
+    "whyIBuy": "舊版我用過，當時覺得唔算特別。但今次係 L’Oréal Group 收購後重新調配嘅配方，加入連同集團 SkinCeuticals 都未用上嘅新科技，令我重新心動，真係非常值得期待！"
   },
   {
     "id": "takami-skinpeel-hand-nail",
@@ -291,7 +304,8 @@ window.PRODUCTS = [
         "jpyTaxExclusive": 3000
       }
     ],
-    "imagePosition": "50% 100%"
+    "imagePosition": "50% 100%",
+    "whyIBuy": "新推出嘅手部同指甲護理！用開佢嘅面部精華，所以對呢款新品都好有興趣，想試下效果。"
   },
   {
     "id": "maquillage-essence-base-ex",
@@ -312,7 +326,8 @@ window.PRODUCTS = [
         "jpyTaxExclusive": 3000
       }
     ],
-    "imagePosition": "50% 12%"
+    "imagePosition": "50% 12%",
+    "whyIBuy": "又係喺好多年度愛用品分享見到嘅一支！價錢吸引，好想試下佢嘅養膚感同上妝效果。"
   },
   {
     "id": "albion-wrinkle-illuminating-day-cream",
@@ -333,7 +348,8 @@ window.PRODUCTS = [
         "jpyTaxExclusive": 10600
       }
     ],
-    "imagePosition": "50% 20%"
+    "imagePosition": "50% 20%",
+    "whyIBuy": "用過舊版，膚感真係一流：滋潤但唔笠，我用亦冇出暗粒。再睇到日本 YouTuber 嘅防曬實測分享，令我更想回購，享受貴婦級嘅護膚感。"
   }
 ];
 window.CATEGORIES = [{"id":"all","label":"全部產品"},{"id":"makeup","label":"化妝品"},{"id":"skincare","label":"護膚品"}];
