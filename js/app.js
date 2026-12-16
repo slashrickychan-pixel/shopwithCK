@@ -103,6 +103,10 @@
   }
 
   // ---------- views ----------
+  function productImageStyle(p) {
+    return p.imagePosition ? ' style="object-fit:cover;object-position:' + esc(p.imagePosition) + '"' : "";
+  }
+
   function productCard(p) {
     var badges = '<span class="badge">預訂</span>';
     if (p.sample) badges += '<span class="badge badge-sample">示例</span>';
@@ -110,7 +114,7 @@
     return (
       '<a class="card" href="#/product/' + esc(p.id) + '">' +
         '<div class="card-media">' +
-          '<img src="' + esc(p.images[0]) + '" alt="' + esc(p.brand + " " + p.name) + '" loading="lazy" />' +
+          '<img src="' + esc(p.images[0]) + '"' + productImageStyle(p) + ' alt="' + esc(p.brand + " " + p.name) + '" loading="lazy" />' +
           (badges ? '<div class="badges">' + badges + "</div>" : "") +
         "</div>" +
         '<div class="card-body">' +
@@ -197,8 +201,9 @@
         "</nav>" +
         '<article class="detail">' +
           '<div class="gallery">' +
-            '<div class="gallery-main"><img id="main-img" src="' + esc(p.images[0]) + '" alt="' + esc(p.brand + " " + p.name) + '" /></div>' +
+            '<div class="gallery-main"><img id="main-img" src="' + esc(p.images[0]) + '"' + productImageStyle(p) + ' alt="' + esc(p.brand + " " + p.name) + '" /></div>' +
             thumbs +
+            (p.imageCaption ? '<p class="hint">' + esc(p.imageCaption) + "</p>" : "") +
           "</div>" +
           '<div class="detail-info">' +
             (p.sample ? '<p><span class="badge badge-sample">示例產品</span></p>' : "") +

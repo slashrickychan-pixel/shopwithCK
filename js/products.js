@@ -1,4 +1,5 @@
-// Owner-confirmed catalogue and HKD prices. Product photos pending.
+// Prices: Japanese tax-exclusive price × 0.06, rounded upward to HK$10.
+// b idol loose powder uses the REGULAR tax-exclusive price of JPY 1,800.
 window.PRODUCTS = [
   {
     "id": "curel-mousse-serum-120g",
@@ -31,6 +32,158 @@ window.PRODUCTS = [
       {
         "label": "IV · 8.8g 正裝",
         "price": 720
+      }
+    ]
+  },
+  {
+    "id": "dior-capture-pdrn-shot",
+    "category": "skincare",
+    "brand": "Dior",
+    "name": "完美活能超效PDRN亮肌精華",
+    "englishName": "Dior Capture PDRN-Shot",
+    "japaneseName": "ディオール カプチュール PDR-CNショット",
+    "description": "日本代購預訂產品。款式及規格以所選選項為準。",
+    "images": [
+      "images/products/IMG_4501.png"
+    ],
+    "imagePosition": "50% 13%",
+    "imageCaption": "產品參考截圖；售價以本頁港幣標價為準。",
+    "variants": [
+      {
+        "label": "20ml",
+        "price": 710,
+        "jpyTaxExclusive": 11800
+      }
+    ]
+  },
+  {
+    "id": "dior-capture-le-serum",
+    "category": "skincare",
+    "brand": "Dior",
+    "name": "完美活能超效活氧緊緻精華",
+    "englishName": "Dior Capture Le Sérum",
+    "japaneseName": "ディオール カプチュール ル セラム",
+    "description": "日本代購預訂產品。款式及規格以所選選項為準。",
+    "images": [
+      "images/products/IMG_4502.png"
+    ],
+    "imagePosition": "50% 13%",
+    "imageCaption": "產品參考截圖；售價以本頁港幣標價為準。",
+    "variants": [
+      {
+        "label": "30ml",
+        "price": 950,
+        "jpyTaxExclusive": 15700
+      },
+      {
+        "label": "50ml",
+        "price": 1280,
+        "jpyTaxExclusive": 21200
+      }
+    ]
+  },
+  {
+    "id": "bidol-aisare-loose-powder-01",
+    "category": "makeup",
+    "brand": "b idol",
+    "name": "愛され定妝碎粉",
+    "englishName": "Aisare Loose Powder",
+    "japaneseName": "愛されルースパウダー",
+    "description": "日文名稱：愛されルースパウダー。中文名稱為翻譯，未確認香港官方譯名。\n日本代購預訂產品。款式及規格以所選選項為準。",
+    "images": [
+      "images/products/IMG_4504.jpeg"
+    ],
+    "imagePosition": "50% 23%",
+    "imageCaption": "產品參考截圖；售價以本頁港幣標價為準。",
+    "variants": [
+      {
+        "label": "01 しっとり肌",
+        "price": 110,
+        "jpyTaxExclusive": 1800
+      }
+    ]
+  },
+  {
+    "id": "bidol-fuwa-hoppe-cheek-01",
+    "category": "makeup",
+    "brand": "b idol",
+    "name": "柔霧胭脂",
+    "englishName": "Fuwa Hoppe Cheek",
+    "japaneseName": "ふわほっぺチーク",
+    "description": "日文名稱：ふわほっぺチーク。中文名稱為翻譯，未確認香港官方譯名。\n日本代購預訂產品。款式及規格以所選選項為準。",
+    "images": [
+      "images/products/IMG_4505.jpeg"
+    ],
+    "imagePosition": "50% 25%",
+    "imageCaption": "產品參考截圖；售價以本頁港幣標價為準。",
+    "variants": [
+      {
+        "label": "01 微笑みコーラルベージュ",
+        "price": 100,
+        "jpyTaxExclusive": 1600
+      }
+    ]
+  },
+  {
+    "id": "haku-night-cream-mask",
+    "category": "skincare",
+    "brand": "SHISEIDO HAKU",
+    "name": "藥用美白晚霜面膜",
+    "englishName": "HAKU Night Cream Mask",
+    "japaneseName": "薬用 美白ナイトクリームマスク",
+    "description": "日文名稱：薬用 美白ナイトクリームマスク。中文名稱為翻譯，未確認香港官方譯名。\n日本代購預訂產品。款式及規格以所選選項為準。",
+    "images": [
+      "images/products/IMG_4506.jpeg"
+    ],
+    "imagePosition": "50% 52%",
+    "imageCaption": "產品參考截圖；售價以本頁港幣標價為準。",
+    "variants": [
+      {
+        "label": "75g",
+        "price": 510,
+        "jpyTaxExclusive": 8500
+      }
+    ]
+  },
+  {
+    "id": "elegance-plaisir-eyes-10",
+    "category": "makeup",
+    "brand": "Elégance",
+    "name": "Plaisir Eyes 單色眼影",
+    "englishName": "Plaisir Eyes",
+    "japaneseName": "プレジール アイズ",
+    "description": "日文名稱：プレジール アイズ。中文名稱為翻譯，未確認香港官方譯名。\n日本代購預訂產品。款式及規格以所選選項為準。",
+    "images": [
+      "images/products/IMG_4507.jpeg"
+    ],
+    "imagePosition": "50% 24%",
+    "imageCaption": "產品參考截圖；售價以本頁港幣標價為準。",
+    "variants": [
+      {
+        "label": "10 ディープブラウン（深棕色）",
+        "price": 210,
+        "jpyTaxExclusive": 3500
+      }
+    ]
+  },
+  {
+    "id": "dior-forever-on-set-powder-05",
+    "category": "makeup",
+    "brand": "Dior",
+    "name": "恆久貼肌定妝蜜粉",
+    "englishName": "Dior Forever On Set Powder",
+    "japaneseName": "ディオール フォーエヴァー オン セット パウダー",
+    "description": "日本代購預訂產品。款式及規格以所選選項為準。",
+    "images": [
+      "images/products/IMG_4510.jpeg"
+    ],
+    "imagePosition": "50% 40%",
+    "imageCaption": "產品參考截圖；售價以本頁港幣標價為準。",
+    "variants": [
+      {
+        "label": "05 Crystal Pink",
+        "price": 450,
+        "jpyTaxExclusive": 7500
       }
     ]
   }
