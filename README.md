@@ -36,3 +36,22 @@ Seven new products (eight variants) added from the owner's ten screenshots. Exis
 | Dior Dior Forever On Set Powder | 05 Crystal Pink | 7500 | 450 |
 
 Dior Chinese names checked against Dior Hong Kong. b idol, HAKU and Plaisir Eyes Chinese labels are descriptive translations; no Hong Kong official translation confirmed. Original Japanese names retained. Unknown weights are not invented. Payment remains disabled.
+
+## ELIXIR, TAKAMI, MAQuillAGE and ALBION additions
+
+Eight products added from owner screenshots; all preorder, full-size. Prices use the supplied Japanese prices before tax.
+
+| Product | Variant | JPY before tax | HKD |
+|---|---|---:|---:|
+| ELIXIR Total V Firming Cream ca | 50g 正裝 | 10200 | 620 |
+| ELIXIR Retinopower Wrinkle Cream ba L | 22g | 8000 | 480 |
+| ELIXIR The Serum aa | 50ml 正裝 | 8100 | 490 |
+| TAKAMI Skinpeel | 30ml | 5200 | 320 |
+| TAKAMI Essence 5CE Premium | 30ml | 7500 | 450 |
+| TAKAMI Skin Peel Hand & Nail | 正裝（容量待確認） | 3000 | 180 |
+| MAQuillAGE Essence Base EX | Pure Ivory（ピュアアイボリー） | 3000 | 180 |
+| ALBION S-UV Cut Wrinkle Illuminating Day Cream | 50g | 10600 | 640 |
+
+TAKAMI Hand & Nail: screenshot says 100g, official Japanese lineup says 40g. Capacity remains explicitly pending owner confirmation; do not silently replace the SKU. TAKAMI 5CE Premium is retained as the Japanese Premium version, not the HK 5C+E version. MAQuillAGE weight is not supplied and is omitted.
+
+Naming references: https://elixir.com.hk/products/ ; https://www.takami-labo.com.hk/zh-hant/products/ ; https://www.takami-labo.com/products/lineup ; https://maquillage.shiseido.co.jp/features/essence-base-ex/ . Unverified Hong Kong names are labelled as translations.
