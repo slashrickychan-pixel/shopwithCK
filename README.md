@@ -6,7 +6,7 @@ Run: `python3 -m http.server 8000` and open http://localhost:8000.
 
 ## Current setup
 - Elégance La Poudre Haute Nuance, IV, 8.8g with case: HK$720. No refill.
-- All products are preorders. 20 February cutoff, expected arrival in Hong Kong 28 February. Year requires confirmation.
+- Products without `availability: "in_stock"` are preorders. 20 February cutoff, expected arrival in Hong Kong 28 February. Year requires confirmation.
 - SF Express freight collect only; customer pays shipping.
 - Full payment required. Unavailable items receive a full refund of their item amount.
 - Stripe interface is a disabled preview only. No payments or orders are processed.
@@ -54,3 +54,9 @@ Eight products added from owner screenshots; all preorder, full-size. Prices use
 TAKAMI Hand & Nail: screenshot says 100g, official Japanese lineup says 40g. Capacity remains explicitly pending owner confirmation; do not silently replace the SKU. TAKAMI 5CE Premium is retained as the Japanese Premium version, not the HK 5C+E version. MAQuillAGE weight is not supplied and is omitted.
 
 Naming references: https://elixir.com.hk/products/ ; https://www.takami-labo.com.hk/zh-hant/products/ ; https://www.takami-labo.com/products/lineup ; https://maquillage.shiseido.co.jp/features/essence-base-ex/ . Unverified Hong Kong names are labelled as translations.
+
+## In-stock products
+
+INIKA Phytofuse Renew Eye Cream: HK$360. Box date is the manufacturing date. Open within three years of manufacture and before June 2027; use within six months after opening. Reduced price due to approaching opening deadline; size not supplied, so not invented.
+
+La Roche-Posay Mela B3 Serum: 30ml HK$380; 50ml HK$480. Both new products are in stock with SF Express freight collect. These are owner-set prices, not JPY conversion prices. Card, detail, payment and copy text distinguish stock from preorder; online payment remains disabled.

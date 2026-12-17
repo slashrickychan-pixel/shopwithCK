@@ -350,6 +350,48 @@ window.PRODUCTS = [
     ],
     "imagePosition": "50% 20%",
     "whyIBuy": "用過舊版，膚感真係一流：滋潤但唔笠，我用亦冇出暗粒。再睇到日本 YouTuber 嘅防曬實測分享，令我更想回購，享受貴婦級嘅護膚感。"
+  },
+  {
+    "id": "inika-phytofuse-renew-eye-cream",
+    "category": "skincare",
+    "brand": "INIKA Organic",
+    "name": "Phytofuse Renew 眼霜",
+    "englishName": "Phytofuse Renew Eye Cream",
+    "availability": "in_stock",
+    "description": "有現貨｜優惠價 HK$360｜順豐到付。\n盒上標示為生產日期，須於生產日期起三年內開封。此批貨品請於2027年6月前開封，開封後6個月內使用。\n因接近開封期限，現以優惠價出售。",
+    "whyIBuy": "我最愛嘅眼霜！用落對改善眼周紋有感，配合冰感陶瓷按摩頭，按摩時好舒服。",
+    "images": [
+      "images/products/IMG_4571.jpeg"
+    ],
+    "variants": [
+      {
+        "label": "正裝",
+        "price": 360
+      }
+    ]
+  },
+  {
+    "id": "la-roche-posay-mela-b3",
+    "category": "skincare",
+    "brand": "La Roche-Posay",
+    "name": "Mela B3 美白精華液",
+    "englishName": "Mela B3 Serum",
+    "availability": "in_stock",
+    "description": "有現貨｜30ml HK$380／50ml HK$480｜順豐到付。",
+    "whyIBuy": "我用後覺得膚色均勻咗，暗瘡印亦淡咗。質地容易吸收，對我嘅混油肌嚟講保濕度啱啱好。",
+    "images": [
+      "images/products/IMG_4572.jpeg"
+    ],
+    "variants": [
+      {
+        "label": "30ml",
+        "price": 380
+      },
+      {
+        "label": "50ml",
+        "price": 480
+      }
+    ]
   }
 ];
 window.CATEGORIES = [{"id":"all","label":"全部產品"},{"id":"makeup","label":"化妝品"},{"id":"skincare","label":"護膚品"}];
